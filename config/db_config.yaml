@@ -1,0 +1,7 @@
+default:
+  redshift:
+    host: your-redshift-host
+    port: 5439
+    db: dev
+    user: awsuser
+    password: yourpassword

@@ -1,0 +1,7 @@
+aws:
+  region: us-east-1
+  profile: default
+rds:
+  host: placeholder
+  user: placeholder
+  password: placeholder
